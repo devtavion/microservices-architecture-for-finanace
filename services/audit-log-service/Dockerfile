@@ -15,7 +15,7 @@ WORKDIR /app
 COPY --from=build /app/target/audit-log-service-0.0.1-SNAPSHOT.jar audit-log-service.jar
 
 # Expose port
-EXPOSE 9003
+EXPOSE 8001
 
 # Run the app
 ENTRYPOINT ["java","-jar","audit-log-service.jar"]
